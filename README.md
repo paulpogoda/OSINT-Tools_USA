@@ -169,6 +169,7 @@ Vehicle registration, identification, and tracking resources divided by category
 - **[FAA Aircraft Registry](https://registry.faa.gov/aircraftinquiry/)** - Federal Aviation Administration aircraft registration database
 - **[FAA Releasable Aircraft Database](https://www.faa.gov/licenses_certificates/aircraft_certification/aircraft_registry/releasable_aircraft_download)** - Complete downloadable FAA aircraft registration database
 - **[FlightAware](https://flightaware.com)** - Flight tracking with aircraft registration and ownership data
+- **[Phantom Tide](https://phantom.labs.jamessawyer.co.uk)** - Public monitoring map for restricted airspace, maritime activity, and incidents
 - **[AviationDB Aircraft Query](https://www.aviationdb.com/Aviation/AircraftQuery.shtm)** - Comprehensive aircraft database with ownership information
 
 ---
