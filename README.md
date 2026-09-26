@@ -66,6 +66,7 @@ Business registries, company searches, corporate transparency, and tax informati
 
 ### Global Search
 - **[Open Corporates](https://opencorporates.com/)
+- **[Barcodepedia](https://barcodepedia.com/)** - Look up a US UPC barcode to find the brand owner, licensee and GS1 registrant behind a product
 
 ### State Business Entity Searches
 
